@@ -21,7 +21,12 @@ Given my current investment holdings (mutual funds or ETF) in @src/VanguardHoldi
 ```txt
 Based on my age of 45 and retirement at 65, recommend a rebalancing strategy in @report/RebalanceStrategy.md for every 5 years until retirement. Suggest ETFs that are contained in @src/ETFs.csv that will help ensure the objectives of
 * Having enough money to live until I am 90
-* Live comfortably in a home that is fully owned (no loan) where my average expenses are $2000
+* Live comfortably in a home that is fully owned (no loan) where my average expenses are $2000 per month
 * Accounts for average US annular inflation averages (see @src/Inflation.csv)
 ```
 
+## Comparison
+
+```txt
+Compare these funds: VOO, VTI, VTSAX. Please provide the fund objectives, expense ratios, average return over various periods of time, and other information useful in understanding the differences between these funds. Use @src/ETFs.csv for return data. Create a markdown report in the `report/` directory for the comparison.
+```
