@@ -10,11 +10,10 @@ Comprehensive investment portfolio analysis and retirement planning system. Gene
 
 ## Source
 
-Vanguard Activity (Holdings & Trades): https://personal1.vanguard.com/ofu-open-fin-exchange-webapp/ofx-welcome
-Vanguard Performance: https://personal-performance.web.vanguard.com/
-Vanguard ETFs: https://advisors.vanguard.com/investments/etfs
-
-Inflation: https://data.bls.gov/pdq/SurveyOutputServlet & https://www.investopedia.com/inflation-rate-by-year-7253832
+1. Vanguard Activity (Holdings & Trades): https://personal1.vanguard.com/ofu-open-fin-exchange-webapp/ofx-welcome
+1. Vanguard Performance: https://personal-performance.web.vanguard.com/ (see [formatted Google Sheet](https://docs.google.com/spreadsheets/d/1-apsKuNGtCgfhYE7LQepR-dEl7HS01V4CI2TWeCRmB4/edit?gid=0#gid=0))
+1. Vanguard ETFs: https://advisors.vanguard.com/investments/etfs
+1. Inflation: https://data.bls.gov/pdq/SurveyOutputServlet & https://www.investopedia.com/inflation-rate-by-year-7253832
 
 ## Key Features
 - ✅ Portfolio holdings analysis across 4 accounts
