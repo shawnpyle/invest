@@ -3,6 +3,8 @@
 ## Holdings
 
 ```txt
+Update @report/Holdings.md with updated values in files referenced in this original prompt:
+
 Given my current investment holdings (mutual funds or ETF) in @src/VanguardHoldings.csv spanning multiple accounts and the recent performance in @src/VanguardPerformance.csv, provide a markdown report that provides information (markdown tables preferred) for each holding in @report/Holdings.md. This reports should include the information for each holding including
 * Name of investment
 * Symbol of investment
@@ -29,4 +31,16 @@ Based on my age of 45 and retirement at 65, recommend a rebalancing strategy in 
 
 ```txt
 Compare these funds: VOO, VTI, VTSAX. Please provide the fund objectives, expense ratios, average return over various periods of time, and other information useful in understanding the differences between these funds. Use @src/ETFs.csv for return data. Create a markdown report in the `report/` directory for the comparison.
+```
+
+## Tax Reduction
+
+```txt
+I am married with 3 children, own and live in a single family with a mortgage, have about $1 million invested in ETFs within traditional and Roth IRAs, own two cars, and carry no other debt. My wife and I both work providing close to $200,000 annually. From time to time, I do odd jobs through my LLC for additional income. I also contribute close to $20,000 to charitable organizations during the year., As a tax accountant, recommend to me the best ways to lower my taxable income thereby reducing the amount of taxes I have to pay filing jointly. I want to pay as little tax as possible. Where possible, please provide IRS publication numbers (e.g. Form 1040 or Form W-4) and a URL to access this publication. Please provide a report about how to limit taxable income and reducing taxes in @report/TaxStrategies.md.
+```
+
+## Market Downturn
+
+```txt
+Create @report/EvaluatingDownturns.md report that determines how to spot if the US market is ready for a downturn, where market prices fall and enter a bear market. List different ways to determine bubbles or other indicators that would likely mean that the market is going to correct. Where possible, provide URLs to indicators that can be checked often. Provide a score about the current state of the US market.
 ```
