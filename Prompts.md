@@ -44,3 +44,13 @@ I am married with 3 children, own and live in a single family with a mortgage, h
 ```txt
 Create @report/EvaluatingDownturns.md report that determines how to spot if the US market is ready for a downturn, where market prices fall and enter a bear market. List different ways to determine bubbles or other indicators that would likely mean that the market is going to correct. Where possible, provide URLs to indicators that can be checked often. Provide a score about the current state of the US market.
 ```
+
+```txt
+Based on the evaluation in @report/EvaluatingDownturns.md and my current @src/VanguardAccounts.csv, provide @report/DownturnRecommendation.md on rebalancing that would handle a 10-15% market correction but yet stay relatively aggressive to capitalize on the bull market that follows.
+```
+
+## Reminders/Alerts
+
+```txt
+Make some recommendations on how to get market alerts for things detailed in @report/DownturnRecommendation.md and @report/EvaluatingDownturns.md. If there isn't a free solution, recommend low-cost options. If there isn't anything, provide some ideas on how to implement such a solution to time market downturns and upturns. Put recommendations in @report/AlertRecommendation.md.
+```
