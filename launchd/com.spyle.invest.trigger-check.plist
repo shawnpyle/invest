@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.spyle.invest.trigger-check</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/bundle</string>
+    <string>exec</string>
+    <string>ruby</string>
+    <string>/Users/spyle/projects/personal/invest/src/triggers/check_triggers.rb</string>
+  </array>
+
+  <key>WorkingDirectory</key>
+  <string>/Users/spyle/projects/personal/invest</string>
+
+  <!-- Run every hour -->
+  <key>StartInterval</key>
+  <integer>3600</integer>
+
+  <key>RunAtLoad</key>
+  <true/>
+
+  <key>StandardOutPath</key>
+  <string>/tmp/com.spyle.invest.trigger-check.out</string>
+
+  <key>StandardErrorPath</key>
+  <string>/tmp/com.spyle.invest.trigger-check.err</string>
+
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    <key>HOME</key>
+    <string>/Users/spyle</string>
+  </dict>
+</dict>
+</plist>

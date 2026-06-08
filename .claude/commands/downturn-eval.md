@@ -10,7 +10,19 @@ Get today's date with `date +%Y%m%d`. Output file: `report/YYYYMMDD-DownturnEval
 
 ## Step 1: Research Current Market Indicators
 
-Fetch current values for each indicator using WebSearch and WebFetch. Do NOT use old report data — research fresh values for today's date.
+### 1a. Fetch FRED Economic Indicators via API
+
+Run this bash command to pull live FRED data (Sahm Rule, Unemployment, Yield Curve, 10Y Treasury, CPI):
+
+```bash
+(set -a; source .env; set +a; ruby src/fred/fetch_indicators.rb)
+```
+
+Record the output — these are the authoritative values for the 5 FRED-sourced indicators below.
+
+### 1b. Fetch Remaining Indicators via WebFetch / WebSearch
+
+Do NOT use old report data — research fresh values for today's date.
 
 | Indicator | Where to Fetch | What to Record |
 |-----------|---------------|----------------|
@@ -18,17 +30,17 @@ Fetch current values for each indicator using WebSearch and WebFetch. Do NOT use
 | **Buffett Indicator** | https://www.currentmarketvaluation.com/models/buffett-indicator.php | Current % and standard deviations above mean |
 | **Forward P/E (S&P 500)** | https://www.currentmarketvaluation.com/models/price-earnings.php | Current forward P/E |
 | **VIX** | https://finance.yahoo.com/quote/%5EVIX/ | Current level, 52-week high |
-| **Sahm Rule** | Search "Sahm Rule recession indicator current [MONTH YEAR]" | Current reading (trigger = 0.50) |
-| **Unemployment Rate** | Search "US unemployment rate [MONTH YEAR]" | Latest monthly reading |
-| **Yield Curve (10Y-2Y)** | Search "10 year 2 year Treasury yield spread [MONTH YEAR]" | Current spread (negative = inverted) |
-| **10-Year Treasury Yield** | Search "10 year Treasury yield current [MONTH YEAR]" | Current yield % |
-| **CPI Inflation** | Search "US CPI inflation rate [MONTH YEAR]" | Latest annual rate |
+| **Sahm Rule** | Use FRED script output (SAHMREALTIME) | Current reading (trigger = 0.50) |
+| **Unemployment Rate** | Use FRED script output (UNRATE) | Latest monthly reading |
+| **Yield Curve (10Y-2Y)** | Use FRED script output (T10Y2Y) | Current spread (negative = inverted) |
+| **10-Year Treasury Yield** | Use FRED script output (DGS10) | Current yield % |
+| **CPI Inflation** | Use FRED script output (CPIAUCSL YoY) | Latest annual rate |
 | **Market Breadth** | Search "NYSE advance decline line market breadth [MONTH YEAR]" | A/D line trend vs S&P |
 | **Margin Debt** | https://www.currentmarketvaluation.com/models/margin-debt.php | Current level and standard deviations above mean |
 | **CNN Fear & Greed** | Search "CNN Fear Greed Index current [MONTH YEAR]" | Current score (0-100) |
 | **S&P 500 vs 200-day MA** | Search "S&P 500 200 day moving average [MONTH YEAR]" | SPX price vs 200-day MA value |
 
-If any URL is unreachable, use WebSearch with the current month and year to find the value from a reliable financial source.
+If any non-FRED URL is unreachable, use WebSearch with the current month and year to find the value from a reliable financial source.
 
 ---
 

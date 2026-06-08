@@ -32,13 +32,13 @@ The US market has improved from HIGH to ELEVATED risk since January 2026, driven
 
 | Indicator | Current Value | Trigger Level | Change vs Jan 2026 | Status |
 |-----------|--------------|--------------|-------------------|--------|
-| Sahm Rule | **0.13** | ≥0.50 = recession | ↓↓ from 0.35 | 🟢 Healthy |
+| Sahm Rule | **0.10** | ≥0.50 = recession | ↓↓ from 0.35 | 🟢 Healthy |
 | Unemployment | **4.3%** (May 2026, stable) | Rising trend | Stable vs 4.4% | 🟢 Healthy |
 | Yield Curve (10Y-2Y) | **+0.38%** (normalized) | Negative = inverted | Similar | 🟢 Normalized |
 | CPI Inflation | **3.8%** (April 2026) | Rising >3% = Fed risk | ↑↑ from 2.6% | 🟡 Re-accelerating |
 | **Sub-score** | **22/100** | | | |
 
-**Key finding:** Economic fundamentals improved significantly. Sahm Rule at 0.13 (far below 0.50 trigger) and 172K jobs added in May indicate a healthy labor market. The yield curve has normalized after the 2022-2024 inversion. **Critical new risk:** CPI re-accelerated to 3.8% in April — driven by energy (+17.9% YoY, gasoline +28.4%) — with forecasters projecting potential 6% in Q2. This raises the risk of a forced Fed hawkish pivot and re-inversion of the yield curve.
+**Key finding:** Economic fundamentals improved significantly. Sahm Rule at 0.10 (far below 0.50 trigger) and 172K jobs added in May indicate a healthy labor market. The yield curve has normalized after the 2022-2024 inversion. **Critical new risk:** CPI re-accelerated to 3.8% in April — driven by energy (+17.9% YoY, gasoline +28.4%) — with forecasters projecting potential 6% in Q2. This raises the risk of a forced Fed hawkish pivot and re-inversion of the yield curve.
 
 ---
 
@@ -71,13 +71,13 @@ The US market has improved from HIGH to ELEVATED risk since January 2026, driven
 
 | Indicator | Current Value | Warning Level | Status |
 |-----------|-------------|--------------|--------|
-| 10Y Treasury Yield | **4.55%** | | |
+| 10Y Treasury Yield | **4.47%** | | |
 | CPI (April 2026) | **3.8%** | Rising >3% | 🟡 Re-accelerating |
-| Real Rate (10Y - CPI) | **0.75%** (4.55% − 3.8%) | >2.5% = headwind | 🟢 Low |
+| Real Rate (10Y - CPI) | **0.67%** (4.47% − 3.80%) | >2.5% = headwind | 🟢 Low |
 | Fed Direction | **Potentially hawkish** | Rate hike risk | 🟡 Uncertain |
 | **Sub-score** | **65/100** | | |
 
-**Key finding:** The real interest rate of 0.75% is low and not itself a valuation headwind. However, CPI re-accelerating to 3.8% (potentially 6% in Q2) represents a material shift from January's 2.6% trend. If inflation stays elevated, the Fed may be forced to raise rates — a scenario that could compress current CAPE 41+ valuations significantly, as higher rates compete with equity returns.
+**Key finding:** The real interest rate of 0.67% is low and not itself a valuation headwind. However, CPI re-accelerating to 3.8% (potentially 6% in Q2) represents a material shift from January's 2.6% trend. If inflation stays elevated, the Fed may be forced to raise rates — a scenario that could compress current CAPE 41+ valuations significantly, as higher rates compete with equity returns.
 
 ---
 
@@ -135,11 +135,11 @@ Based on ELEVATED (48/100) risk score and current fundamentals:
 | Indicator | Current | **Fire Action At** | Meaning |
 |-----------|---------|-------------------|---------|
 | VIX | 19.60 | Sustained ≥25 (3+ days) | Correction underway |
-| Sahm Rule | 0.13 | ≥0.50 | Recession started |
+| Sahm Rule | 0.10 | ≥0.50 | Recession started |
 | S&P 500 | 7,384 | Close below 200-day MA (~6,858) | Technical breakdown |
 | Unemployment | 4.3% | Rising to 4.8%+ | Sahm approaching trigger |
 | CPI | 3.8% | Sustained ≥5% | Fed forced to hike |
-| 10Y yield | 4.55% | Spikes above 5.5% | Rate shock to valuations |
+| 10Y yield | 4.47% | Spikes above 5.5% | Rate shock to valuations |
 | CAPE | 41.57 | Crosses 45 | Dot-com bubble extreme |
 | VTI price | $363.38 | ≤**$345.21** (−5%) | **Reinvestment trigger** |
 
@@ -151,7 +151,7 @@ Based on ELEVATED (48/100) risk score and current fundamentals:
 |----------|---------|---------|-----------|
 | Overall Risk Score | 68/100 (HIGH) | **48/100 (ELEVATED)** | ✅ Improved |
 | Valuation | Extreme | Extreme | ➡ Unchanged |
-| Sahm Rule | 0.35 | 0.13 | ✅ Much better |
+| Sahm Rule | 0.35 | 0.10 | ✅ Much better |
 | Market Breadth | Bearish divergence | Constructive | ✅ Much better |
 | Yield Curve | Positive | Positive | ➡ Unchanged |
 | VIX | 15 (spiking) | 19.60 | ⚠️ Slightly higher |
