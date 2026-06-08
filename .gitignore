@@ -1,1 +1,6 @@
 .DS_Store
+.env
+vendor/bundle
+.bundle
+state/
+src/data/

@@ -1,0 +1,51 @@
+empower:
+  name: "Empower 401k"
+  login_url: "https://justworks.empower-retirement.com/"
+  post_login_url: "https://justworks.empower-retirement.com/participant/home/#/dashboard/retirement-income"
+  login_pattern: "login|signin|auth"
+  username_env: "EMPOWER_USERNAME"
+  wait_for_url_pattern: 'empower-retirement.com|dashboard|accounts|holdings'
+  login_timeout_ms: 360000
+
+  # Scalar values extracted to flat output keys
+  fields:
+    - key: total_balance
+      selector: '[class*="total-balance"], [class*="accountBalance"]'
+      transform: float
+
+  # Repeating rows extracted to an array of objects
+  collections:
+    - key: holdings
+      row_selector: '[class*="fund"], [class*="holding"], [class*="investment"]'
+      fields:
+        - key: name
+          selector: '[class*="name"], [class*="fund-name"]'
+        - key: value
+          selector: '[class*="value"], [class*="balance"]'
+          transform: float
+        - key: percent
+          selector: '[class*="percent"], [class*="allocation"]'
+          transform: float
+
+optum:
+  name: "Optum HSA"
+  login_url: "https://www.optumbank.com/sign-in.html"
+  login_pattern: "sign-in|login|signin"
+  username_env: "OPTUM_USERNAME"
+  wait_for_url_pattern: 'optumbank\.com\/(?!sign-in)|dashboard|accounts|hsa'
+  login_timeout_ms: 360000
+
+  # Click investment tab before scraping if present (some HSA plans only)
+  actions:
+    - type: click_if_present
+      selector: '[class*="invest"], a[href*="invest"]'
+
+  fields:
+    - key: hsa_cash_balance
+      selector: '[class*="hsa-balance"], [class*="availableBalance"]'
+      transform: float
+    - key: investment_balance
+      selector: '[class*="invest-balance"], [class*="investmentValue"]'
+      transform: float
+    - key: total_balance
+      derived: "hsa_cash_balance + investment_balance"
